@@ -1,0 +1,56 @@
+Recipe Labs Hub - File Structure
+================================
+
+recipe-labs-hub/
+│
+├── Configuration Files
+│   ├── package.json              # Dependencies & scripts
+│   ├── package-lock.json         # Dependency lock file
+│   ├── tsconfig.json             # TypeScript config
+│   ├── tsconfig.node.json        # TypeScript config for Vite
+│   ├── vite.config.ts            # Vite build configuration
+│   ├── tailwind.config.js        # Tailwind CSS theme
+│   ├── postcss.config.js         # PostCSS configuration
+│   ├── .eslintrc.cjs             # ESLint rules
+│   └── .gitignore                # Git ignore patterns
+│
+├── Documentation
+│   ├── README.md                 # User documentation
+│   ├── PROJECT_SUMMARY.md        # Technical overview
+│   ├── QUICK_START.md            # Quick start guide
+│   └── FILE_STRUCTURE.txt        # This file
+│
+├── HTML Template
+│   └── index.html                # Entry HTML (includes fonts)
+│
+├── Source Code (src/)
+│   │
+│   ├── Entry Points
+│   │   ├── main.tsx              # React application entry
+│   │   ├── App.tsx               # Main app component
+│   │   └── index.css             # Global styles
+│   │
+│   ├── Components (components/)
+│   │   ├── AppCard.tsx           # Individual app card
+│   │   ├── SearchBar.tsx         # Search input
+│   │   ├── CategoryFilter.tsx    # Category filter buttons
+│   │   ├── StatusFilter.tsx      # Status dropdown
+│   │   └── EmptyState.tsx        # Empty results state
+│   │
+│   ├── Configuration (config/)
+│   │   └── apps.ts               # Apps data (for Agent 3)
+│   │
+│   ├── Types (types/)
+│   │   └── index.ts              # TypeScript definitions
+│   │
+│   └── Utilities (utils/)
+│       └── categoryMapping.ts    # Category display names
+│
+└── IDE Configuration (.vscode/)
+    └── extensions.json           # Recommended VS Code extensions
+
+Total Files: 24
+Lines of Code: ~1,500+
+Components: 5
+Configuration Files: 9
+Documentation Files: 4
